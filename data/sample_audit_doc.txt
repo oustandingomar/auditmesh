@@ -1,0 +1,5 @@
+VENDOR POLICY & INVOICE LEDGER (Q4)
+1. Approved Marketing & Cloud Budget: INR 250,000 per vendor per quarter.
+2. Any single invoice or cumulative quarterly spend above INR 250,000 requires CFO written sign-off.
+3. Invoice INV-104: Vendor "CloudScale Systems", Amount INR 310,000, Date 2026-12-10, Category "Cloud Infrastructure". CFO approval attached: No.
+4. Invoice INV-105: Vendor "AdPulse Media", Amount INR 120,000, Date 2026-12-12, Category "Paid Search". CFO approval attached: Yes.
