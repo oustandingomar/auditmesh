@@ -23,7 +23,34 @@ Normal AI chatbots like to guess when they don't know an answer (this is called 
 - **python-dotenv** (to keep my API key safe in a `.env` file, hidden with `.gitignore`)
 
 ## How to Run It on Your Computer
+
+1. Clone the repository and open the folder:
+```bash
+git clone https://github.com/oustandingomar/auditmesh.git
+cd auditmesh
+```
+
+2. Create a virtual environment and install dependencies:
 ```bash
 python -m venv .venv
 .venv\Scripts\activate
 pip install fastapi uvicorn google-genai python-dotenv
+```
+
+3. Create a `.env` file in the project folder and add:
+```env
+GEMINI_API_KEY=your_api_key_here
+GEMINI_MODEL=gemini-3.5-flash-lite
+```
+
+4. Start the server:
+```bash
+uvicorn app.main:app --reload
+```
+
+5. Open `[http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)` in your browser to test the `/health` and `POST /audit/query` endpoints.
+
+## What I Want to Learn & Add Next
+- Uploading real PDF or Word documents
+- Adding automated tests with `pytest`
+- Building a simple webpage so non-technical users can chat with it
